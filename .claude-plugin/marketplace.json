@@ -1,0 +1,6 @@
+{
+  "name": "diego978-caceria",
+  "description": "Una cacería en pixel art al costado del chat de Claude Code",
+  "owner": { "name": "diego978" },
+  "plugins": [{ "name": "caceria", "source": "./" }]
+}

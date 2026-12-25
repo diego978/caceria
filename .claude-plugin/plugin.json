@@ -1,0 +1,1 @@
+{ "name": "caceria", "version": "0.2.0", "author": { "name": "diego978" }, "description": "Una cacería en pixel art al costado del chat: Claude pelea contra criaturas mientras trabaja, sube de nivel y junta equipo", "types": "./types/index.d.ts" }
